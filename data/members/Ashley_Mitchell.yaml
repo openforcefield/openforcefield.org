@@ -1,12 +1,12 @@
 name: Ashley Mitchell
-role: Science Communicator
+role: Research Software Engineer
 filter-role: Staff
 lab:
 title:
 institution:
 img: ashley-mitchell.jpg
 webpage: "https://yoshanuikabundi.me/"
-description: _Documentation, tutorials, best practices_
+description: _Scientific software development, biomolecular simulation and benchmarking, documentation infrastructure, user experience, workshops and tutorials_
 google_scholar: https://scholar.google.com.au/citations?user=ZYBbCkUAAAAJ&hl=en
 ORCID: 0000-0002-8246-5113
 github: yoshanuikabundi
